@@ -136,7 +136,11 @@ Durante os testes o Gemini respondeu algumas vezes `503 – This model is curren
 ```bash
 git clone https://github.com/digidweb/desafio-ia-e-automacao
 cd desafio-ia-e-automacao
-cp .env.example .env          # preencha GEMINI_API_KEY, EMAIL_DESTINO e EMAIL_REMETENTE
+cp .env.example .env         
+```
+Coloque os valores nas variáveis GEMINI_API_KEY, EMAIL_DESTINO e EMAIL_REMETENTE no arquivo .env
+
+```bash
 sudo docker compose up -d --build
 ```
 
